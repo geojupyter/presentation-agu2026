@@ -1,0 +1,34 @@
+version: 1
+
+project:
+  title: "GeoJupyter @ AGU 2026"
+  authors:
+    - name: "Fernando Perez"
+      orcid: "0000-0002-1725-9815"
+    - name: "Maryam Hosseini"
+      orcid: "0000-0002-4088-810X"
+    - name: "Matt Fisher"
+      orcid: "0000-0003-3260-5445"
+  license: "MIT"
+  github: &repo-url "https://github.com/geojupyter/presentation-agu2026"
+  exclude:
+    - "_*"
+    - "README.md"
+  plugins:
+    - "https://raw.githubusercontent.com/mfisher87/mystmd-plugin-emoji-shortcodes/refs/heads/main/emoji-shortcodes.mjs"
+  toc:
+    - file: "index.md"
+
+site:
+  template: "book-theme"
+  actions:
+    - title: "GeoJupyter home"
+      url: "https://geojupyter.org"
+    - title: "View source"
+      url: *repo-url
+  options:
+    hide_toc: true
+    hide_outline: true
+    favicon: "assets/images/logo.png"
+    logo: "assets/images/logo.png"
+    logo_text: "GeoJupyter @ AGU 2026"
