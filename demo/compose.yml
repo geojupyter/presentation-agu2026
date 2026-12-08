@@ -9,4 +9,4 @@ services:
     volumes:
       # For this to work the home directory must already exist and be owned by user 1000
       - "./.home:/home/jovyan"
-      - "./demo.ipynb:/home/jovyan/demo.ipynb"
+      - "./notebook:/home/jovyan/notebook"
