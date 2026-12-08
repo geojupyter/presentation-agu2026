@@ -4,3 +4,6 @@
 
 # MyST build outputs
 _build
+
+# Jupyter ephemera
+.ipynb_checkpoints/
